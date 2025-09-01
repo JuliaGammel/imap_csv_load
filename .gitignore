@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env/
+.env
+!.env.example
+poetry.lock
+*.log
+pytest_cache/
+benchmarks/
+.idea/
+tests/
